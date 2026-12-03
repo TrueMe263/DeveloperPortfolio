@@ -1,0 +1,139 @@
+========================================
+1. HOME DIRECTORY CONTENTS
+Command: ls -la ~
+========================================
+total 96
+drwxr-x---+  30 ikshit  staff    960  3 Dec 12:11 .
+drwxr-xr-x    5 root    admin    160 12 Sep 16:37 ..
+-r--------    1 ikshit  staff      7 12 Sep 16:37 .CFUserTextEncoding
+drwxr-xr-x@   4 ikshit  staff    128 28 Sep 15:12 .config
+drwx------@   7 ikshit  staff    224 17 Nov 19:09 .copilot
+-rw-r--r--@   1 ikshit  staff  14340  2 Dec 14:13 .DS_Store
+drwxr-xr-x@   5 ikshit  staff    160 30 Nov 17:32 .gemini
+-rw-r--r--    1 ikshit  staff     93  3 Dec 12:11 .gitconfig
+-rw-------    1 ikshit  staff     20  3 Dec 12:11 .lesshst
+drwxr-xr-x@   3 ikshit  staff     96 28 Sep 15:12 .local
+-rw-r--r--@   1 ikshit  staff     26 28 Sep 15:12 .profile
+drwx------+ 116 ikshit  staff   3712  3 Dec 10:58 .Trash
+drwxr-xr-x@   6 ikshit  staff    192 26 Oct 10:10 .vscode
+drwxr-xr-x@   3 ikshit  staff     96 13 Sep 11:05 .vscode-shared
+-rw-------    1 ikshit  staff   7153  3 Dec 12:11 .zsh_history
+drwx------   24 ikshit  staff    768  3 Dec 12:11 .zsh_sessions
+-rw-r--r--@   1 ikshit  staff     26 28 Sep 15:12 .zshrc
+drwxr-xr-x    5 ikshit  staff    160  9 Oct 19:13 cse103_backups
+drwxr-xr-x    4 ikshit  staff    128 13 Nov 19:01 cse103_lab
+drwx------@  11 ikshit  staff    352  3 Dec 12:21 Desktop
+drwxr-xr-x    3 ikshit  staff     96 30 Nov 18:08 developer-portfolio
+drwxr-xr-x    8 ikshit  staff    256  3 Dec 12:12 DeveloperPortfolio
+drwx------@   3 ikshit  staff     96 13 Sep 21:08 Documents
+drwx------@  11 ikshit  staff    352  3 Dec 10:58 Downloads
+drwx------@  86 ikshit  staff   2752 16 Sep 21:49 Library
+drwx------    4 ikshit  staff    128 12 Sep 11:22 Movies
+drwx------+   4 ikshit  staff    128 13 Sep 09:11 Music
+drwx------+   5 ikshit  staff    160 13 Sep 11:03 Pictures
+drwxr-xr-x+   4 ikshit  staff    128 12 Sep 16:37 Public
+-rw-r--r--    1 ikshit  staff   1244 27 Nov 23:20 README.md
+
+========================================
+2. RUNNING PROCESSES
+Command: ps aux | head -10
+========================================
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_windowserver      399   1.7  0.9 437639712 148192   ??  Ss   10:58AM   8:12.05 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+root               407   1.6  0.1 435369824  21376   ??  Ss   10:58AM   0:20.57 /usr/libexec/runningboardd
+_coreaudiod        410   1.3  0.3 435317040  49616   ??  Ss   10:58AM   0:33.50 /usr/sbin/coreaudiod
+ikshit             811   0.7  1.8 486779376 309744   ??  S    10:58AM   0:37.13 /Applications/Spotify.app/Contents/MacOS/Spotify --autostart
+ikshit            1216   0.6  0.8 435950640 133376   ??  S    11:52AM   0:09.00 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+ikshit            1298   0.5 10.0 509454672 1670800   ??  Ss   12:03PM   2:46.17 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+_driverkit         591   0.4  0.0 435251312   7376   ??  Ss   10:58AM   0:12.53 /System/Library/DriverExtensions/AppleCentauriBeta.dext/AppleCentauriBeta com.apple.driver.AppleCentauriBeta 0x100001027 com.apple.driver.AppleCentauriBeta
+root               391   0.3  0.2 435314560  27568   ??  Ss   10:58AM   0:14.59 /usr/sbin/bluetoothd
+root               366   0.2  0.1 435392912  16832   ??  Ss   10:58AM   0:00.47 /usr/libexec/xprotectd
+
+========================================
+3. DISK USAGE
+Command: df -h
+========================================
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    15Gi   379Gi     4%    459k  4.0G    0%   /
+devfs            201Ki   201Ki     0Bi   100%     698     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   379Gi     1%       0  4.0G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi    15Gi   379Gi     4%    1.2k  4.0G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   1.0Gi   379Gi     1%     493  4.0G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      51  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.6Mi   528Mi     2%     864  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    47Gi   379Gi    11%    548k  4.0G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s1     460Gi    15Gi   379Gi     4%    459k  4.0G    0%   /System/Volumes/Update/mnt1
+
+========================================
+4. MEMORY STATISTICS
+Command: vm_stat
+========================================
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     6762.
+Pages active:                                 399485.
+Pages inactive:                               397774.
+Pages speculative:                               928.
+Pages throttled:                                   0.
+Pages wired down:                             105322.
+Pages purgeable:                               90650.
+"Translation faults":                        8411978.
+Pages copy-on-write:                          219893.
+Pages zero filled:                          13295781.
+Pages reactivated:                            554314.
+Pages purged:                                 242103.
+File-backed pages:                            287624.
+Anonymous pages:                              510563.
+Pages stored in compressor:                   274047.
+Pages occupied by compressor:                  96093.
+Decompressions:                                86687.
+Compressions:                                 502448.
+Pageins:                                      557748.
+Pageouts:                                       6720.
+Swapins:                                           0.
+Swapouts:                                          0.
+Pages tagged:                                  78805.
+Pages tagged resident:                         64011.
+Pages tagged compressed:                       14794.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 2642.
+Pages tag-storage free:                          156.
+Pages tag-storage non-tag pageable:            29900.
+Pages tag-storage non-tag wired:                  70.
+Bytes of compressed tags:                    2199872.
+Tagged compressions:                           21702.
+Tagged decompressions:                          6125.
+
+========================================
+5. MEMORY PRESSURE
+Command: memory_pressure
+========================================
+The system has 17179869184 (1048576 pages with a page size of 16384).
+
+Stats: 
+Pages free: 6413 
+Pages purgeable: 90650 
+Pages purged: 242103 
+
+Swap I/O:
+Swapins: 0 
+Swapouts: 0 
+
+Page Q counts:
+Pages active: 399484 
+Pages inactive: 397775 
+Pages speculative: 931 
+Pages throttled: 0 
+Pages wired down: 105323 
+
+Compressor Stats:
+Pages used by compressor: 96093 
+Pages decompressed: 86687 
+Pages compressed: 502448 
+
+File I/O:
+Pageins: 557750 
+Pageouts: 6720 
+
+System-wide memory free percentage: 79%
